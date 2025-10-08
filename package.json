@@ -1,0 +1,25 @@
+{
+  "name": "vehicle-catalog-api",
+  "version": "1.0.0",
+  "description": "Catalog of vehicles API",
+  "keywords": [
+    "API",
+    "Catalog",
+    "Vehicles"
+  ],
+  "homepage": "https://github.com/mscopa/vehicle-catalog-api#readme",
+  "bugs": {
+    "url": "https://github.com/mscopa/vehicle-catalog-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mscopa/vehicle-catalog-api.git"
+  },
+  "license": "ISC",
+  "author": "Mauro Copa",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
