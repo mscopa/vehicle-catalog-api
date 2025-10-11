@@ -5,7 +5,7 @@
     "description": "An api to manage vehicle cataloging, a family business for Argentina.",
     "version": "1.0.0"
   },
-  "host": "https://vehicle-catalog-api.onrender.com",
+  "host": "vehicle-catalog-api.onrender.com",
   "basePath": "/",
   "schemes": [
     "http",
