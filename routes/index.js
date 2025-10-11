@@ -4,6 +4,8 @@ const passport = require('passport');
 router.use('/', require('./swagger'));
 router.use('/users', require('./users'));
 router.use('/makes', require('./makes'));
+router.use('/models', require('./models'));
+router.use('/versions', require('./versions'));
 router.get('/login', passport.authenticate('github'), (req, res) => {});
 router.get('/logout', function(req, res, next) {
     req.logout(function(err) {

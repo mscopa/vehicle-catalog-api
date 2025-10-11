@@ -1,6 +1,8 @@
 [
     {
-        "_id": "a84896fd-f145-4e76-8440-1d0e07d8fecf",
+        "_id": {
+            "$oid": "7dc2075c5ea81aebcc42f2db"
+        },
         "name": "Badlands (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_671198f2e3a44a05a2846177590be855.webp",
         "fuel_type": "No especificado",
@@ -112,10 +114,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e964e040-9b12-4ff8-8cb7-6d27043055b4"
+        "model_id": {
+            "$oid": "7a64dc12e2244fd2298e9d14"
+        }
     },
     {
-        "_id": "e6eabf94-fa82-4e66-a948-a7d2bf0fcb48",
+        "_id": {
+            "$oid": "78d85bd0c1bd03b97c1e89c9"
+        },
         "name": "Big Bend 1.5L (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_e8e3923ca46b4dee85122b6a8536671c.webp",
         "fuel_type": "No especificado",
@@ -225,10 +231,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "bbc9280e-2389-47c4-9fa4-086dbfd3b600"
+        "model_id": {
+            "$oid": "e230d73347d328d86c758168"
+        }
     },
     {
-        "_id": "3758e4ad-db6e-4367-a864-bc5a5c6a1310",
+        "_id": {
+            "$oid": "ab884877d361a0861e969d14"
+        },
         "name": "Badlands 2.0L (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_e8e3923ca46b4dee85122b6a8536671c.webp",
         "fuel_type": "No especificado",
@@ -341,10 +351,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "bbc9280e-2389-47c4-9fa4-086dbfd3b600"
+        "model_id": {
+            "$oid": "e230d73347d328d86c758168"
+        }
     },
     {
-        "_id": "36be5195-7fc9-4c9c-b397-9dbad04f3c3a",
+        "_id": {
+            "$oid": "b679127702ce8fc6738524f3"
+        },
         "name": "Van Mediana Techo Normal (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_db4cf01192c74689bfcc87d170d7ee41.webp",
         "fuel_type": "No especificado",
@@ -451,10 +465,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "18497ba2-2fd9-4933-bed2-1839f5523559"
+        "model_id": {
+            "$oid": "21982220d166044531ef61e6"
+        }
     },
     {
-        "_id": "cb4b88ed-6abe-4fe1-a3a6-586b868036c3",
+        "_id": {
+            "$oid": "1b5909a2823b70df080fa377"
+        },
         "name": "Van Mediana Techo Elevado (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_db4cf01192c74689bfcc87d170d7ee41.webp",
         "fuel_type": "No especificado",
@@ -561,10 +579,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "18497ba2-2fd9-4933-bed2-1839f5523559"
+        "model_id": {
+            "$oid": "21982220d166044531ef61e6"
+        }
     },
     {
-        "_id": "86464207-e8d1-4796-b74b-987239bb4a4e",
+        "_id": {
+            "$oid": "8e761b51fbf034f9425e726e"
+        },
         "name": "Van Larga Techo Elevado (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_db4cf01192c74689bfcc87d170d7ee41.webp",
         "fuel_type": "No especificado",
@@ -671,10 +693,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "18497ba2-2fd9-4933-bed2-1839f5523559"
+        "model_id": {
+            "$oid": "21982220d166044531ef61e6"
+        }
     },
     {
-        "_id": "cdf66263-d0ca-4d91-8e8e-27c229705720",
+        "_id": {
+            "$oid": "79008e26ecc0da5014dece60"
+        },
         "name": "Chasis Cabina (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d730feb992e64dc298b8c552aa639b4b.webp",
         "fuel_type": "No especificado",
@@ -781,10 +807,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "18497ba2-2fd9-4933-bed2-1839f5523559"
+        "model_id": {
+            "$oid": "21982220d166044531ef61e6"
+        }
     },
     {
-        "_id": "0426bc8f-2cd2-401a-aa46-472b9ee6fe77",
+        "_id": {
+            "$oid": "cb03074b542c4df06fef7cc3"
+        },
         "name": "Titanium 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_1ec51f26a5494b0e97dea66283c1685d.webp",
         "fuel_type": "No especificado",
@@ -899,10 +929,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "73f2f681-f2a6-43c2-b7a9-a0cb06ba8201"
+        "model_id": {
+            "$oid": "cf4d4825ef30a7cbac495d5b"
+        }
     },
     {
-        "_id": "8d35fc78-3c0c-4567-baae-eed90691b5ed",
+        "_id": {
+            "$oid": "dd067c99c6ec4d47b8a93e59"
+        },
         "name": "Lariat Powerboost (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_ad68f19891b84bc6a0e7531f9b394877.webp",
         "fuel_type": "No especificado",
@@ -1026,10 +1060,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "5e7f7cb9-8cc0-4c4b-b009-fc3e92f8ddff"
+        "model_id": {
+            "$oid": "42d65b17baaf5c1f903bd9da"
+        }
     },
     {
-        "_id": "e0420f78-3f81-43a2-9aac-c0e4b8f45a7c",
+        "_id": {
+            "$oid": "31945c8184056297e5ce666a"
+        },
         "name": "3.5L Cabina Doble 4x4 Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9527866fefb84e3e840b1fd28e2a23c0.jpg",
         "fuel_type": "No especificado",
@@ -1134,10 +1172,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "813808a8-a1a0-4411-83f0-ce53d6efd813"
+        "model_id": {
+            "$oid": "6de82e1e841d14d55be2ae0f"
+        }
     },
     {
-        "_id": "5f6db50a-5452-417e-87cb-bf4c4bcefa0e",
+        "_id": {
+            "$oid": "acc905b1cbac9ec8a4338039"
+        },
         "name": "Tremor V8 5.0L Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_1ead3d6a5d54475892fc82ba6959fd8a.webp",
         "fuel_type": "No especificado",
@@ -1242,10 +1284,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0c05f802-b6f2-47ae-9f41-0d5449eb3f36"
+        "model_id": {
+            "$oid": "8ec58064847b8d4c5b596c01"
+        }
     },
     {
-        "_id": "f119f3a5-713b-4b5b-bd63-101b37816344",
+        "_id": {
+            "$oid": "36be2ea5f2b90160704d45b5"
+        },
         "name": "Platinum (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_0dc95764a8254b04adab97d9380ee1fb.webp",
         "fuel_type": "No especificado",
@@ -1365,10 +1411,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0d19779c-d82c-4bf1-a5d0-43661f23bac1"
+        "model_id": {
+            "$oid": "668fdf3ff643cedcd9f1c75c"
+        }
     },
     {
-        "_id": "4d31f0cd-d6f0-4258-aa5d-3cc085a44b94",
+        "_id": {
+            "$oid": "83fddb8c518e13c156d8332e"
+        },
         "name": "XLT (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_8f129844bfe84ad8b39b80848a82aa87.webp",
         "fuel_type": "No especificado",
@@ -1465,10 +1515,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "d3ed152b-b9fc-4d20-b803-50304eae2ccc"
+        "model_id": {
+            "$oid": "f33f23388107ed1485f332f1"
+        }
     },
     {
-        "_id": "19086ac8-5d14-4432-afcc-e433a4923cb8",
+        "_id": {
+            "$oid": "d628a5a59a520f0ac9155b9a"
+        },
         "name": "Tremor (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_8f129844bfe84ad8b39b80848a82aa87.webp",
         "fuel_type": "No especificado",
@@ -1570,10 +1624,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "d3ed152b-b9fc-4d20-b803-50304eae2ccc"
+        "model_id": {
+            "$oid": "f33f23388107ed1485f332f1"
+        }
     },
     {
-        "_id": "7ae94718-85a8-4676-ac65-e572a7c62376",
+        "_id": {
+            "$oid": "cf9bdaeb277a2637f3ba0fb6"
+        },
         "name": "2.5L (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_91329e47266d48a6bb9df8c8e91ba8db.webp",
         "fuel_type": "No especificado",
@@ -1676,10 +1734,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ba39d578-b669-47b4-8135-80a00b3f9872"
+        "model_id": {
+            "$oid": "6218f4317f7c4e8b45333eb0"
+        }
     },
     {
-        "_id": "4be47e6e-27d6-44c1-8c38-47967dec73ce",
+        "_id": {
+            "$oid": "943ffc64374b53573007034f"
+        },
         "name": "GT 5.0L V8 Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_2abcf17dcdc94ff1a86173be1522f430.jpg",
         "fuel_type": "No especificado",
@@ -1782,10 +1844,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "640fe0fe-473e-472c-a4a2-6190f1168d8e"
+        "model_id": {
+            "$oid": "9803a767d3d20dd6e8e4e980"
+        }
     },
     {
-        "_id": "7078305a-6916-4a2e-bc5c-59bace6b6570",
+        "_id": {
+            "$oid": "8fc0068f8c867bb0e7ffe492"
+        },
         "name": "Dark Horse (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f2229c5bd2d94255944ef7da0c20e0d1.webp",
         "fuel_type": "No especificado",
@@ -1888,10 +1954,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "640fe0fe-473e-472c-a4a2-6190f1168d8e"
+        "model_id": {
+            "$oid": "9803a767d3d20dd6e8e4e980"
+        }
     },
     {
-        "_id": "63620a19-7854-4fc1-856b-c77acf18bfbf",
+        "_id": {
+            "$oid": "4fdc28ef1fa5598c9b24dd88"
+        },
         "name": "GT Performance (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9b48c45ff5df45fe9c49df0636f5c65f.jpg",
         "fuel_type": "No especificado",
@@ -2011,10 +2081,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "b378d01b-bc46-4428-9c8e-148d0a00fc82"
+        "model_id": {
+            "$oid": "cf6b2eeadb7490db0bb58baf"
+        }
     },
     {
-        "_id": "40949c32-3a58-4895-9acb-a13648558576",
+        "_id": {
+            "$oid": "27fba314578603b662cd904d"
+        },
         "name": "XL 4x2 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2119,10 +2193,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "d189e217-64f3-4fdf-badd-80a2e1fad24b",
+        "_id": {
+            "$oid": "e8648247df7271a1b5a9a82f"
+        },
         "name": "XL 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2227,10 +2305,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "a3dd77f2-6846-4deb-a0e5-979dd1681338",
+        "_id": {
+            "$oid": "f38788c2cc54d4c252a0bfe8"
+        },
         "name": "XLS 4x2 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2338,10 +2420,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "7a677e33-e413-45a1-8a86-9d311c411daa",
+        "_id": {
+            "$oid": "b3dd1cd33a0c7d692e83705f"
+        },
         "name": "XLT 4x2 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2450,10 +2536,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "fdcfe88e-9f08-45bc-b54b-85ded85835b7",
+        "_id": {
+            "$oid": "567d75d2455e1469ce796799"
+        },
         "name": "XLT 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2562,10 +2652,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "313ba1f4-de1f-4181-a70e-1856a410bed9",
+        "_id": {
+            "$oid": "7181fd2cb97e42b153f612c6"
+        },
         "name": "Black 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2674,10 +2768,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "b955689a-ba73-4383-b1e1-7d81868a858c",
+        "_id": {
+            "$oid": "ecfc1ab31b38d0db4a6e4313"
+        },
         "name": "XLS 4x4 Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2785,10 +2883,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "752656ac-1696-491a-841c-41876af63750",
+        "_id": {
+            "$oid": "30fa587761967c89293fb7a9"
+        },
         "name": "Limited 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -2898,10 +3000,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "aa07a6b7-b6b6-4a79-af9a-426fb23e62c0",
+        "_id": {
+            "$oid": "2bf5bb0c0aeea02b81a02de8"
+        },
         "name": "Limited+ 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_12d8a53248e34505a1af15c586355ca2.webp",
         "fuel_type": "No especificado",
@@ -3011,10 +3117,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9"
+        "model_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        }
     },
     {
-        "_id": "3e4a3978-8b33-4e46-8148-250955eb2c70",
+        "_id": {
+            "$oid": "e57310ddb27b6cf377a24e08"
+        },
         "name": "3.0L 4x4 CD Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_c95a6e60d3324a39970ead5860da0b98.webp",
         "fuel_type": "No especificado",
@@ -3125,10 +3235,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "73e7d1ec-9e8c-4ccf-b52e-5c94a45922a4"
+        "model_id": {
+            "$oid": "b76449cbb549ba92a2cb5665"
+        }
     },
     {
-        "_id": "bb6d965b-3373-43ea-949e-eb7b1143f08e",
+        "_id": {
+            "$oid": "d4e76394dfffbd3065785e67"
+        },
         "name": "SEL (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d3d8cf822db5480fb55259a742496a6e.webp",
         "fuel_type": "No especificado",
@@ -3228,10 +3342,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "d1390bb7-3e79-4745-b76b-56dfebe30868"
+        "model_id": {
+            "$oid": "4b29fd5f396c9865f78305d4"
+        }
     },
     {
-        "_id": "8419ec4d-b03e-44b2-bba6-712fbe2fe9d6",
+        "_id": {
+            "$oid": "319f77bb14f73c3db676df58"
+        },
         "name": "Titanium (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d3d8cf822db5480fb55259a742496a6e.webp",
         "fuel_type": "No especificado",
@@ -3335,10 +3453,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "d1390bb7-3e79-4745-b76b-56dfebe30868"
+        "model_id": {
+            "$oid": "4b29fd5f396c9865f78305d4"
+        }
     },
     {
-        "_id": "6479ab97-26e0-4c63-b9ef-32a53bc7a6fb",
+        "_id": {
+            "$oid": "a1933103e9b9bc8b28e149e0"
+        },
         "name": "Van Mediana 350M 2.2L TDi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_14ff89f0f5554e0b945b84029c184feb.jpg",
         "fuel_type": "No especificado",
@@ -3435,10 +3557,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0a26752a-4702-4f4f-b3ee-fec08efd7c8c"
+        "model_id": {
+            "$oid": "cada76149f49a5e636ce8812"
+        }
     },
     {
-        "_id": "558cc12c-2d17-430a-807b-3358b9e022ec",
+        "_id": {
+            "$oid": "a62f1ec4932a39727248ff66"
+        },
         "name": "Van Mediana L2H2 2.2L TDi TE (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_14ff89f0f5554e0b945b84029c184feb.jpg",
         "fuel_type": "No especificado",
@@ -3535,10 +3661,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0a26752a-4702-4f4f-b3ee-fec08efd7c8c"
+        "model_id": {
+            "$oid": "cada76149f49a5e636ce8812"
+        }
     },
     {
-        "_id": "da6d71f9-c956-45d7-a969-a0a60138bcda",
+        "_id": {
+            "$oid": "0d9538a6191d48ac56c9bb7b"
+        },
         "name": "Van Larga 2.2L TDi TE (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_14ff89f0f5554e0b945b84029c184feb.jpg",
         "fuel_type": "No especificado",
@@ -3635,10 +3765,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0a26752a-4702-4f4f-b3ee-fec08efd7c8c"
+        "model_id": {
+            "$oid": "cada76149f49a5e636ce8812"
+        }
     },
     {
-        "_id": "c971a4da-68f3-4579-a90e-84fead07be08",
+        "_id": {
+            "$oid": "cedfc3009134bd4dca0a02bb"
+        },
         "name": "Van Larga 2.2L TDi TE Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_14ff89f0f5554e0b945b84029c184feb.jpg",
         "fuel_type": "No especificado",
@@ -3735,10 +3869,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0a26752a-4702-4f4f-b3ee-fec08efd7c8c"
+        "model_id": {
+            "$oid": "cada76149f49a5e636ce8812"
+        }
     },
     {
-        "_id": "8c015e7a-7888-49ed-8ea6-6fb4db20f2dc",
+        "_id": {
+            "$oid": "da834e871f496459d2bd4510"
+        },
         "name": "2.0L TDi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d730feb992e64dc298b8c552aa639b4b.webp",
         "fuel_type": "No especificado",
@@ -3835,10 +3973,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "f3c68fd8-18da-4d27-b480-2e4c1b30b925"
+        "model_id": {
+            "$oid": "bbc22097d36126679af7accd"
+        }
     },
     {
-        "_id": "f7602c50-0ab7-4b15-84e4-83b18b33e843",
+        "_id": {
+            "$oid": "5480c3d88b30360499d7b246"
+        },
         "name": "TE 2.2L TDi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_5e6280618f67455095043d5c57a65a32.jpg",
         "fuel_type": "No especificado",
@@ -3935,10 +4077,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "c9402385-3800-4839-9d11-725875fad1ad"
+        "model_id": {
+            "$oid": "673ba1babb5b0f0de2e335aa"
+        }
     },
     {
-        "_id": "13b79616-a74b-4fef-b692-1dab4e37f3ce",
+        "_id": {
+            "$oid": "3fecd7e4a8b7270630a95743"
+        },
         "name": "TE 2.2L TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_5e6280618f67455095043d5c57a65a32.jpg",
         "fuel_type": "No especificado",
@@ -4035,10 +4181,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "c9402385-3800-4839-9d11-725875fad1ad"
+        "model_id": {
+            "$oid": "673ba1babb5b0f0de2e335aa"
+        }
     },
     {
-        "_id": "1f5061f8-dea2-4232-b600-cda4a85ef577",
+        "_id": {
+            "$oid": "bd36938a347f2b0d0b70a401"
+        },
         "name": "1.3 Drive (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_2c6ec456efd54bbbb8ee27bf005b8f05.webp",
         "fuel_type": "No especificado",
@@ -4136,10 +4286,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "56bbe90e-23db-44a1-8844-9bd456cb0cdb"
+        "model_id": {
+            "$oid": "2e38e1f2b463a848fdc7c20c"
+        }
     },
     {
-        "_id": "4b539e1f-c74b-4fe0-b9cc-f97084f84246",
+        "_id": {
+            "$oid": "33f3ed4b2aba7de330436a22"
+        },
         "name": "1.3L Like (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d31ca3dcb5bc453ba008af2707a2fcc1.webp",
         "fuel_type": "No especificado",
@@ -4232,10 +4386,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "539b111f-a2d9-4cef-9036-aa5a47f1aa18"
+        "model_id": {
+            "$oid": "3ca5b2bde91841e0a0a96a0d"
+        }
     },
     {
-        "_id": "453ed4db-c54a-46aa-9b03-fa2590252eeb",
+        "_id": {
+            "$oid": "d02856b20591d00bf3d85099"
+        },
         "name": "1.3L Drive Pack Plus (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d31ca3dcb5bc453ba008af2707a2fcc1.webp",
         "fuel_type": "No especificado",
@@ -4332,10 +4490,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "539b111f-a2d9-4cef-9036-aa5a47f1aa18"
+        "model_id": {
+            "$oid": "3ca5b2bde91841e0a0a96a0d"
+        }
     },
     {
-        "_id": "9a7b6a51-ebb4-4163-a9e4-7961727d2dae",
+        "_id": {
+            "$oid": "3c978f3c76d95fcfa9c18b5a"
+        },
         "name": "1.3L Drive Pack Plus CVT (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d31ca3dcb5bc453ba008af2707a2fcc1.webp",
         "fuel_type": "No especificado",
@@ -4433,10 +4595,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "539b111f-a2d9-4cef-9036-aa5a47f1aa18"
+        "model_id": {
+            "$oid": "3ca5b2bde91841e0a0a96a0d"
+        }
     },
     {
-        "_id": "6149f4fb-7a98-4e13-add3-9ffc8a052385",
+        "_id": {
+            "$oid": "ee925ede454b25e4bce06d3b"
+        },
         "name": "1.3L Precision CVT (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_d31ca3dcb5bc453ba008af2707a2fcc1.webp",
         "fuel_type": "No especificado",
@@ -4535,10 +4701,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "539b111f-a2d9-4cef-9036-aa5a47f1aa18"
+        "model_id": {
+            "$oid": "3ca5b2bde91841e0a0a96a0d"
+        }
     },
     {
-        "_id": "9d790baa-3f3d-4575-a705-06dc8a69da49",
+        "_id": {
+            "$oid": "64045bfda56cd8a4b59d4288"
+        },
         "name": "Turbo 270 (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_101838a332b24861a638ae0e2ae5d95c.webp",
         "fuel_type": "No especificado",
@@ -4647,10 +4817,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "f764dee4-82bf-4762-b9ec-05d60341edf9"
+        "model_id": {
+            "$oid": "74ce8b951874da8d6186fb2c"
+        }
     },
     {
-        "_id": "e840f434-6002-4662-9bee-fd618381053e",
+        "_id": {
+            "$oid": "26ebdcf04679d8baf4d3efed"
+        },
         "name": "T270 1.3L GSE (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_2dc0571b3a574f7dac3f00a51fe8fc9d.webp",
         "fuel_type": "No especificado",
@@ -4759,10 +4933,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "bfcc372b-4d57-40a9-bdb1-eebe292da1e3"
+        "model_id": {
+            "$oid": "75d7414ab6652419fe4e24f6"
+        }
     },
     {
-        "_id": "42a7a838-d201-4227-afd7-2bb259ad48c0",
+        "_id": {
+            "$oid": "9fbdefde1801d17b9a7b19c0"
+        },
         "name": "Fire Pack Top (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7fce670fc75e4a16824a0222af7dce36.jpg",
         "fuel_type": "No especificado",
@@ -4853,10 +5031,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "11cf4b94-b823-4621-8dcc-fa044c063178"
+        "model_id": {
+            "$oid": "2ed881709cc610901a6396e2"
+        }
     },
     {
-        "_id": "7b5acb4e-4901-4876-aa90-ca52071ee8c0",
+        "_id": {
+            "$oid": "10102cc756b214cf0deb5d65"
+        },
         "name": "Trekking (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b55162bc377a4e31aef1bfe8a185ce1e.jpg",
         "fuel_type": "No especificado",
@@ -4954,10 +5136,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "de989718-9bb0-4bf9-b009-84a151342e13"
+        "model_id": {
+            "$oid": "10fe7dbd0810382af3dd2707"
+        }
     },
     {
-        "_id": "0815b476-def3-4998-97a6-4251ad6c7396",
+        "_id": {
+            "$oid": "ac5815a1fca2d6975612bdf8"
+        },
         "name": "Drive (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_6becc8435d8742d5a51b5e7c282c8433.webp",
         "fuel_type": "No especificado",
@@ -5063,10 +5249,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "4452b31f-6972-4ed9-8b1f-b8188f8f8999"
+        "model_id": {
+            "$oid": "f0aae8eb00a4438d0df44153"
+        }
     },
     {
-        "_id": "cefd72c3-6111-464d-867f-701e409d0f02",
+        "_id": {
+            "$oid": "b433eb9559afd69e297e2a5c"
+        },
         "name": "Drive CVT (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_6becc8435d8742d5a51b5e7c282c8433.webp",
         "fuel_type": "No especificado",
@@ -5172,10 +5362,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "4452b31f-6972-4ed9-8b1f-b8188f8f8999"
+        "model_id": {
+            "$oid": "f0aae8eb00a4438d0df44153"
+        }
     },
     {
-        "_id": "0b8ede9a-dd18-4e09-98b5-d4d76ba687a4",
+        "_id": {
+            "$oid": "b6a85de70d1f4f52a4cf592b"
+        },
         "name": "Audace CVT (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_6becc8435d8742d5a51b5e7c282c8433.webp",
         "fuel_type": "No especificado",
@@ -5283,10 +5477,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "4452b31f-6972-4ed9-8b1f-b8188f8f8999"
+        "model_id": {
+            "$oid": "f0aae8eb00a4438d0df44153"
+        }
     },
     {
-        "_id": "1886aa79-e04a-4967-aeb7-ee99429b3961",
+        "_id": {
+            "$oid": "6cf48d1811f2c9cb49ef8cae"
+        },
         "name": "Impetus CVT (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_6becc8435d8742d5a51b5e7c282c8433.webp",
         "fuel_type": "No especificado",
@@ -5395,10 +5593,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "4452b31f-6972-4ed9-8b1f-b8188f8f8999"
+        "model_id": {
+            "$oid": "f0aae8eb00a4438d0df44153"
+        }
     },
     {
-        "_id": "7f00b3a7-18df-498c-b0e0-7483e77f8dee",
+        "_id": {
+            "$oid": "2005dec1db22d603cce01996"
+        },
         "name": "T270 1.3L GSE (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b5f4592361a14878a8472fe438af3735.webp",
         "fuel_type": "No especificado",
@@ -5509,10 +5711,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "de8e4ed0-138e-47b5-9323-2d2fc4cceb1b"
+        "model_id": {
+            "$oid": "7f61229e91060bbab6d9f9a8"
+        }
     },
     {
-        "_id": "e0d3ac96-0bb2-4040-8ca1-3dfac95cc497",
+        "_id": {
+            "$oid": "d8f9f6f7b8ac02bbfe685c67"
+        },
         "name": "Freedom Cabina Simple 1.3 Firefly (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9882d375af5242ad88b35434b39c6a0e.webp",
         "fuel_type": "No especificado",
@@ -5606,10 +5812,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "928c17d2-665e-4260-b04a-7e7678176b1c"
+        "model_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        }
     },
     {
-        "_id": "99df5b4a-e4f5-46d4-824f-0f9272e6478f",
+        "_id": {
+            "$oid": "8dbaf4b9cb88d12152106a29"
+        },
         "name": "Freedom Cabina Doble 1.4 Firefly (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9882d375af5242ad88b35434b39c6a0e.webp",
         "fuel_type": "No especificado",
@@ -5703,10 +5913,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "928c17d2-665e-4260-b04a-7e7678176b1c"
+        "model_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        }
     },
     {
-        "_id": "55f51fd0-0b74-4dd0-a0d1-16d331dc640f",
+        "_id": {
+            "$oid": "5ea0517cd2bb9a6da8d5b216"
+        },
         "name": "Volcano Cabina Doble 1.3 Firefly (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9882d375af5242ad88b35434b39c6a0e.webp",
         "fuel_type": "No especificado",
@@ -5805,10 +6019,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "928c17d2-665e-4260-b04a-7e7678176b1c"
+        "model_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        }
     },
     {
-        "_id": "68d7e6e9-54ef-4bcc-95ef-b75da8d76a5a",
+        "_id": {
+            "$oid": "ca27f5c09db02cd4e82edf5e"
+        },
         "name": "Ranch Cabina Doble 1.3 CVT (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9882d375af5242ad88b35434b39c6a0e.webp",
         "fuel_type": "No especificado",
@@ -5905,10 +6123,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "928c17d2-665e-4260-b04a-7e7678176b1c"
+        "model_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        }
     },
     {
-        "_id": "5649c866-eef6-4e0d-95ed-30c094426a20",
+        "_id": {
+            "$oid": "729fd5acffc45f9610cc7483"
+        },
         "name": "Ultra T200 Cabina Doble (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_9882d375af5242ad88b35434b39c6a0e.webp",
         "fuel_type": "No especificado",
@@ -6005,10 +6227,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "928c17d2-665e-4260-b04a-7e7678176b1c"
+        "model_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        }
     },
     {
-        "_id": "078a82d8-382d-45a6-b9b8-92e0344ae426",
+        "_id": {
+            "$oid": "d07340d90d04d683649c02a0"
+        },
         "name": "Endurance (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_998f54e505c4436499d7127404364e5c.webp",
         "fuel_type": "No especificado",
@@ -6115,10 +6341,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e857a92c-86f6-406e-863f-a2888f6c18e1"
+        "model_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        }
     },
     {
-        "_id": "b1bbb86d-9e7b-4f8d-8e2c-a3b554993783",
+        "_id": {
+            "$oid": "281464d996d71a9857e3d6b7"
+        },
         "name": "Endurance 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_998f54e505c4436499d7127404364e5c.webp",
         "fuel_type": "No especificado",
@@ -6225,10 +6455,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e857a92c-86f6-406e-863f-a2888f6c18e1"
+        "model_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        }
     },
     {
-        "_id": "297a6df1-ab00-4aaf-949e-fcee62cbbfba",
+        "_id": {
+            "$oid": "135d57566b377f2e2383f58a"
+        },
         "name": "Freedom 4x4 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_998f54e505c4436499d7127404364e5c.webp",
         "fuel_type": "No especificado",
@@ -6336,10 +6570,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e857a92c-86f6-406e-863f-a2888f6c18e1"
+        "model_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        }
     },
     {
-        "_id": "87604fa3-5edb-4d85-8b8c-3bd09fc09e2c",
+        "_id": {
+            "$oid": "cf6f8656650914a417875068"
+        },
         "name": "Freedom Plus 4x4 Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_998f54e505c4436499d7127404364e5c.webp",
         "fuel_type": "No especificado",
@@ -6449,10 +6687,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e857a92c-86f6-406e-863f-a2888f6c18e1"
+        "model_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        }
     },
     {
-        "_id": "ca2e965b-c8ed-4bcf-baa3-a5e36a6dd346",
+        "_id": {
+            "$oid": "9d9e719f1ab6fd129aa2f52f"
+        },
         "name": "Ranch 4x4 Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_998f54e505c4436499d7127404364e5c.webp",
         "fuel_type": "No especificado",
@@ -6563,10 +6805,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "e857a92c-86f6-406e-863f-a2888f6c18e1"
+        "model_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        }
     },
     {
-        "_id": "f2bfd959-5993-4e03-a62d-666c2a3dcd27",
+        "_id": {
+            "$oid": "17777304494b87e73ab4cd62"
+        },
         "name": "T270 Freedom 4x2 CD Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_c19d25d75c844c049afea1c1e4c6475d.webp",
         "fuel_type": "No especificado",
@@ -6676,10 +6922,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "fb83217c-0ef0-4c1d-94ed-0c452dadc72a"
+        "model_id": {
+            "$oid": "ef16ad9ab9db074b2c1aa593"
+        }
     },
     {
-        "_id": "121e80e7-374f-4adb-b85c-2a97a068df36",
+        "_id": {
+            "$oid": "a52ce00de2583df42e6efe62"
+        },
         "name": "T270 Volcano 4x2 Turbo CD Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_c19d25d75c844c049afea1c1e4c6475d.webp",
         "fuel_type": "No especificado",
@@ -6791,10 +7041,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "fb83217c-0ef0-4c1d-94ed-0c452dadc72a"
+        "model_id": {
+            "$oid": "ef16ad9ab9db074b2c1aa593"
+        }
     },
     {
-        "_id": "39c8e2b0-c7c5-4223-9f4b-701812de6325",
+        "_id": {
+            "$oid": "34619a5e4e541e6911c986d8"
+        },
         "name": "TD350 Volcano 4x4 CD Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_c19d25d75c844c049afea1c1e4c6475d.webp",
         "fuel_type": "No especificado",
@@ -6905,10 +7159,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "fb83217c-0ef0-4c1d-94ed-0c452dadc72a"
+        "model_id": {
+            "$oid": "ef16ad9ab9db074b2c1aa593"
+        }
     },
     {
-        "_id": "c846b2b8-3c2a-4b7b-8fba-80894cb30beb",
+        "_id": {
+            "$oid": "aa9a00dd341119a24ad81064"
+        },
         "name": "TD350 Ultra 4x4 CD Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_c19d25d75c844c049afea1c1e4c6475d.webp",
         "fuel_type": "No especificado",
@@ -7019,10 +7277,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "fb83217c-0ef0-4c1d-94ed-0c452dadc72a"
+        "model_id": {
+            "$oid": "ef16ad9ab9db074b2c1aa593"
+        }
     },
     {
-        "_id": "74d30143-4c6f-4cc4-9331-5839cb31b5cc",
+        "_id": {
+            "$oid": "d8efc4fbb8082fb9dd94249a"
+        },
         "name": "DC 4x2 Trendline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7121,10 +7383,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "f51aee7f-828c-413c-a31e-9ed669ed5b22",
+        "_id": {
+            "$oid": "24f897ba49dd8e8bd986b137"
+        },
         "name": "DC 4x2 Comfortline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7227,10 +7493,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "423844b6-e4e4-4a6b-ad4a-24e206ea4dbb",
+        "_id": {
+            "$oid": "06e2cf7ba6b6fee9e397fd64"
+        },
         "name": "DC 4x4 Trendline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7329,10 +7599,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "2d614ec0-b8b7-4549-ba7d-375fa407380f",
+        "_id": {
+            "$oid": "9f4d2bf319ca3585402b15ef"
+        },
         "name": "DC 4x2 Comfortline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7435,10 +7709,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "7f66ed6d-2c8d-4165-9f70-dd64f05dced1",
+        "_id": {
+            "$oid": "f8a75184315b46959ec1ad78"
+        },
         "name": "DC 4x2 Highline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7543,10 +7821,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "261a0691-6791-4822-88bf-3cd350211c6f",
+        "_id": {
+            "$oid": "50403dfdff4d84ecbd122dd8"
+        },
         "name": "DC 4x2 Highline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7651,10 +7933,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "7a2625c2-4347-4395-9da1-904f4d96be37",
+        "_id": {
+            "$oid": "5a780d9fac3e8ce5759db7a1"
+        },
         "name": "DC Comfortline V6 3.0 TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7755,10 +8041,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "85a9468f-0c66-4c55-8276-c3e447f3fc7f",
+        "_id": {
+            "$oid": "bb191d1112c0191816580a31"
+        },
         "name": "DC Highline V6 3.0 TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7861,10 +8151,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "83a18143-e3f6-4dee-933d-0269276e7ce8",
+        "_id": {
+            "$oid": "a558bde27392e685e39080a9"
+        },
         "name": "DC Extreme V6 3.0 TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -7967,10 +8261,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "79d801c5-4f19-485a-be93-3d238ab4b3ce",
+        "_id": {
+            "$oid": "0c7e05a262bad8479330a786"
+        },
         "name": "DC Hero V6 3.0 TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -8073,10 +8371,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "2d0c6681-f856-4797-9419-b46a00195407",
+        "_id": {
+            "$oid": "44aaccb5d7f7d0cdfedecc5f"
+        },
         "name": "DC Black Style V6 3.0 TDi Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bea5087bbcd64640a9acacb880da37be.webp",
         "fuel_type": "No especificado",
@@ -8179,10 +8481,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea"
+        "model_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        }
     },
     {
-        "_id": "a6811117-3b1d-434d-ae2a-bbc449a31183",
+        "_id": {
+            "$oid": "c48199d6083022efccd6946b"
+        },
         "name": "170 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7f2c24028c384fd8adce7c82b869a0ec.webp",
         "fuel_type": "No especificado",
@@ -8286,10 +8592,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612"
+        "model_id": {
+            "$oid": "19addf726a34052132ff08df"
+        }
     },
     {
-        "_id": "6698e55d-1b48-4209-9b94-effe91af5715",
+        "_id": {
+            "$oid": "338a9078845e4b5ebed25dea"
+        },
         "name": "Trendline 200 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7f2c24028c384fd8adce7c82b869a0ec.webp",
         "fuel_type": "No especificado",
@@ -8393,10 +8703,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612"
+        "model_id": {
+            "$oid": "19addf726a34052132ff08df"
+        }
     },
     {
-        "_id": "1b8f16f0-b001-42eb-a73f-255c1041b853",
+        "_id": {
+            "$oid": "b8c39066ae7564f8a64283f5"
+        },
         "name": "Comfortline 200 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7f2c24028c384fd8adce7c82b869a0ec.webp",
         "fuel_type": "No especificado",
@@ -8504,10 +8818,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612"
+        "model_id": {
+            "$oid": "19addf726a34052132ff08df"
+        }
     },
     {
-        "_id": "83051176-3402-4361-b61d-24ae9d041283",
+        "_id": {
+            "$oid": "967863dbec84207382e98620"
+        },
         "name": "Highline 200 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7f2c24028c384fd8adce7c82b869a0ec.webp",
         "fuel_type": "No especificado",
@@ -8615,10 +8933,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612"
+        "model_id": {
+            "$oid": "19addf726a34052132ff08df"
+        }
     },
     {
-        "_id": "2483151d-145e-4946-b85a-35730638b8c0",
+        "_id": {
+            "$oid": "595a6d2a687644cf4a06bf82"
+        },
         "name": "Outfit 200 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_7f2c24028c384fd8adce7c82b869a0ec.webp",
         "fuel_type": "No especificado",
@@ -8724,10 +9046,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612"
+        "model_id": {
+            "$oid": "19addf726a34052132ff08df"
+        }
     },
     {
-        "_id": "ba1b91c3-9e15-498d-9864-3708f1279a5c",
+        "_id": {
+            "$oid": "ecfece1d66d7477d3c915f1d"
+        },
         "name": "1.6L Track MSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_01bd8671c7164440833188cef3feb27c.webp",
         "fuel_type": "No especificado",
@@ -8816,10 +9142,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "3679df4a-8123-4bf1-9db6-d25308d3f9b3"
+        "model_id": {
+            "$oid": "624bc56f60a9be8248bf0ab3"
+        }
     },
     {
-        "_id": "454a9645-e9d0-4edb-a7e3-cac6dcebfd0c",
+        "_id": {
+            "$oid": "a7f939bbc7391cc0ff0b0d0e"
+        },
         "name": "170 TSi Comfortline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_01bd8671c7164440833188cef3feb27c.webp",
         "fuel_type": "No especificado",
@@ -8908,10 +9238,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "3679df4a-8123-4bf1-9db6-d25308d3f9b3"
+        "model_id": {
+            "$oid": "624bc56f60a9be8248bf0ab3"
+        }
     },
     {
-        "_id": "807bb7be-cbf7-4d92-9d85-72778b6c1cdc",
+        "_id": {
+            "$oid": "562f48fcc4182b870ea86efc"
+        },
         "name": "1.0L Highline 170 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_01bd8671c7164440833188cef3feb27c.webp",
         "fuel_type": "No especificado",
@@ -9007,10 +9341,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "3679df4a-8123-4bf1-9db6-d25308d3f9b3"
+        "model_id": {
+            "$oid": "624bc56f60a9be8248bf0ab3"
+        }
     },
     {
-        "_id": "f6d25f2f-2036-4374-8737-02684a06239e",
+        "_id": {
+            "$oid": "752dec7641f30b7be8f58b17"
+        },
         "name": "1.4L GTS 250 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_01bd8671c7164440833188cef3feb27c.webp",
         "fuel_type": "No especificado",
@@ -9106,10 +9444,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "3679df4a-8123-4bf1-9db6-d25308d3f9b3"
+        "model_id": {
+            "$oid": "624bc56f60a9be8248bf0ab3"
+        }
     },
     {
-        "_id": "e8abb55d-7443-44ff-ba40-d864a1f70385",
+        "_id": {
+            "$oid": "c09223f7c88cc55da4be625a"
+        },
         "name": "CS Trendline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_bdb78ec4e2454fd383fc7b5a7d479a48.webp",
         "fuel_type": "No especificado",
@@ -9199,10 +9541,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a9ba7a8f-18af-4209-b8aa-4dc0cd567dc7"
+        "model_id": {
+            "$oid": "f3f380cf67f15d53eb46d35b"
+        }
     },
     {
-        "_id": "b7a94f8a-a053-4560-a0ad-029aead5d6ae",
+        "_id": {
+            "$oid": "3fac27ae17a4435043386b0e"
+        },
         "name": "CD Comfortline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b8a2ef4e72064459b9b2bc8227ae48d4.webp",
         "fuel_type": "No especificado",
@@ -9292,10 +9638,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a9ba7a8f-18af-4209-b8aa-4dc0cd567dc7"
+        "model_id": {
+            "$oid": "f3f380cf67f15d53eb46d35b"
+        }
     },
     {
-        "_id": "5687b34b-b29d-46bc-95af-d32306ee6ad4",
+        "_id": {
+            "$oid": "b4f25c24892fb268771bdf1d"
+        },
         "name": "CD Extreme (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b8a2ef4e72064459b9b2bc8227ae48d4.webp",
         "fuel_type": "No especificado",
@@ -9388,10 +9738,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a9ba7a8f-18af-4209-b8aa-4dc0cd567dc7"
+        "model_id": {
+            "$oid": "f3f380cf67f15d53eb46d35b"
+        }
     },
     {
-        "_id": "95dac3bd-7b12-4b1e-9b2c-36ef65af0cad",
+        "_id": {
+            "$oid": "721915a7a7aa109181dab2c8"
+        },
         "name": "170 TSi Trendline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_919ce2d849984b2b8641f038f2a619b5.webp",
         "fuel_type": "No especificado",
@@ -9483,10 +9837,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95"
+        "model_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        }
     },
     {
-        "_id": "8c68cc89-3e14-4d2a-aa33-283b5dda2697",
+        "_id": {
+            "$oid": "5cc352cf1c6a194a0fd71f16"
+        },
         "name": "200 TSi Trendline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_919ce2d849984b2b8641f038f2a619b5.webp",
         "fuel_type": "No especificado",
@@ -9579,10 +9937,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95"
+        "model_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        }
     },
     {
-        "_id": "c1856eba-5f0f-4910-8392-fbdb272c43b4",
+        "_id": {
+            "$oid": "e60f799ee9841132aa7dc3ae"
+        },
         "name": "200 TSi Comfortline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_919ce2d849984b2b8641f038f2a619b5.webp",
         "fuel_type": "No especificado",
@@ -9676,10 +10038,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95"
+        "model_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        }
     },
     {
-        "_id": "0e1585a7-382b-4289-a208-cc4d439ffc58",
+        "_id": {
+            "$oid": "9ac40ec43f077c1125d9ed93"
+        },
         "name": "200 TSi Highline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_919ce2d849984b2b8641f038f2a619b5.webp",
         "fuel_type": "No especificado",
@@ -9775,10 +10141,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95"
+        "model_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        }
     },
     {
-        "_id": "2f4673ca-49b6-4065-8799-d00a4fc189f1",
+        "_id": {
+            "$oid": "78761fb668529136e8d46695"
+        },
         "name": "200 TSi Extreme (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_919ce2d849984b2b8641f038f2a619b5.webp",
         "fuel_type": "No especificado",
@@ -9874,10 +10244,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95"
+        "model_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        }
     },
     {
-        "_id": "1404a57e-84d5-4970-a9cf-67aa7e314d74",
+        "_id": {
+            "$oid": "04b9336d39d9b5df39d7a7e9"
+        },
         "name": "Comfortline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f69c75633b894755b2e7381a23aae108.jpg",
         "fuel_type": "No especificado",
@@ -9990,10 +10364,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "181d9c2a-f561-4ed6-bf36-25a8f4914b2f"
+        "model_id": {
+            "$oid": "f28175bcd383196ebb627c03"
+        }
     },
     {
-        "_id": "9b8cd0b5-97fd-4e05-a8f4-775142420eec",
+        "_id": {
+            "$oid": "5af0598f8e2f74de9bfba40a"
+        },
         "name": "Highline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f69c75633b894755b2e7381a23aae108.jpg",
         "fuel_type": "No especificado",
@@ -10106,10 +10484,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "181d9c2a-f561-4ed6-bf36-25a8f4914b2f"
+        "model_id": {
+            "$oid": "f28175bcd383196ebb627c03"
+        }
     },
     {
-        "_id": "32029309-4fd9-4bd8-84e5-7fb2189e697d",
+        "_id": {
+            "$oid": "70a0888a178bc33837c095cd"
+        },
         "name": "Highline Aut Bitono (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f69c75633b894755b2e7381a23aae108.jpg",
         "fuel_type": "No especificado",
@@ -10222,10 +10604,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "181d9c2a-f561-4ed6-bf36-25a8f4914b2f"
+        "model_id": {
+            "$oid": "f28175bcd383196ebb627c03"
+        }
     },
     {
-        "_id": "291a195c-29ab-4c28-a66e-3adc75b00db7",
+        "_id": {
+            "$oid": "e73650f29df215671175d5ba"
+        },
         "name": "Trend (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_feea8d88cb7b4e8fb3eaf2fdbac07234.webp",
         "fuel_type": "No especificado",
@@ -10329,10 +10715,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a1dc261c-bdbb-47f7-93af-62e2623e20a3"
+        "model_id": {
+            "$oid": "e15eb4141f2fff134d2264c2"
+        }
     },
     {
-        "_id": "0445fe09-1ca3-4517-b740-91ac37cad305",
+        "_id": {
+            "$oid": "ca0dee68b916ad82b356fffa"
+        },
         "name": "Comfort (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_21a3d9d848804ca5accd6bc1917853bc.webp",
         "fuel_type": "No especificado",
@@ -10440,10 +10830,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a1dc261c-bdbb-47f7-93af-62e2623e20a3"
+        "model_id": {
+            "$oid": "e15eb4141f2fff134d2264c2"
+        }
     },
     {
-        "_id": "645ca1e9-fecd-41ec-9292-cb21c080658a",
+        "_id": {
+            "$oid": "7fce6e30e0fd972bb3b651a6"
+        },
         "name": "High (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_4806b0bcf88543e48e4962e5b888fae3.webp",
         "fuel_type": "No especificado",
@@ -10551,10 +10945,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a1dc261c-bdbb-47f7-93af-62e2623e20a3"
+        "model_id": {
+            "$oid": "e15eb4141f2fff134d2264c2"
+        }
     },
     {
-        "_id": "2507eb46-2e0a-4500-9ec2-63ee00ba5c71",
+        "_id": {
+            "$oid": "c09a9941db2af5c6f0f9bad3"
+        },
         "name": "Outfit (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_de9ef6ab7b92447db52214f07d1cee73.webp",
         "fuel_type": "No especificado",
@@ -10660,10 +11058,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a1dc261c-bdbb-47f7-93af-62e2623e20a3"
+        "model_id": {
+            "$oid": "e15eb4141f2fff134d2264c2"
+        }
     },
     {
-        "_id": "6a844d0a-bb3e-4be4-b067-d594eb5ccb8d",
+        "_id": {
+            "$oid": "fcdc5481410655028eb02f6f"
+        },
         "name": "Life (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f7ec4794e82648389980c70f1c3f3192.webp",
         "fuel_type": "No especificado",
@@ -10779,10 +11181,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "cba56659-324c-4765-826e-4b89348dc087"
+        "model_id": {
+            "$oid": "d83e49d1be751692fdde1230"
+        }
     },
     {
-        "_id": "95dd7987-235a-4988-9418-07182abab22d",
+        "_id": {
+            "$oid": "034f801e9e2a105c8bde6c86"
+        },
         "name": "R-Line (2026)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_f7ec4794e82648389980c70f1c3f3192.webp",
         "fuel_type": "No especificado",
@@ -10898,10 +11304,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "cba56659-324c-4765-826e-4b89348dc087"
+        "model_id": {
+            "$oid": "d83e49d1be751692fdde1230"
+        }
     },
     {
-        "_id": "33b40d38-01d6-4ba7-b03f-b7fa7cf9c950",
+        "_id": {
+            "$oid": "5752b9867197521a27880a07"
+        },
         "name": "Life 350 (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_954423484bfa4837a2348a759b5cf69e.jpg",
         "fuel_type": "No especificado",
@@ -11017,10 +11427,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "cba56659-324c-4765-826e-4b89348dc087"
+        "model_id": {
+            "$oid": "d83e49d1be751692fdde1230"
+        }
     },
     {
-        "_id": "dc301793-bce4-499f-aa63-8650348b604b",
+        "_id": {
+            "$oid": "1dcb446a47dc3752deef7201"
+        },
         "name": "350 TSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_92a80509b3f14cbda9680afa2a99c3e2.webp",
         "fuel_type": "No especificado",
@@ -11122,10 +11536,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "0e0568fd-c3d8-4aa2-922f-c315d02db237"
+        "model_id": {
+            "$oid": "7a804d9e303436e1a1e4a697"
+        }
     },
     {
-        "_id": "84e38a01-d970-49e0-9915-b90b50696342",
+        "_id": {
+            "$oid": "0a758461c8fb0ba9c85a0a35"
+        },
         "name": "MSi (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b1d955afec114104ac572accdd250aa2.webp",
         "fuel_type": "No especificado",
@@ -11216,10 +11634,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa"
+        "model_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        }
     },
     {
-        "_id": "9c353dda-ff39-4c0f-8728-c240aa277158",
+        "_id": {
+            "$oid": "b229b6188ee5c06097730e84"
+        },
         "name": "Trendline Aut (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b1d955afec114104ac572accdd250aa2.webp",
         "fuel_type": "No especificado",
@@ -11313,10 +11735,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa"
+        "model_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        }
     },
     {
-        "_id": "0f73a8ce-814f-420f-ad0c-08bbc88e268b",
+        "_id": {
+            "$oid": "439adb07d1c2a91ec533a24d"
+        },
         "name": "Comfortline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b1d955afec114104ac572accdd250aa2.webp",
         "fuel_type": "No especificado",
@@ -11409,10 +11835,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa"
+        "model_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        }
     },
     {
-        "_id": "8b2acf26-969f-4d27-81de-89989ba5a815",
+        "_id": {
+            "$oid": "80441da7b6c671fedde0ec62"
+        },
         "name": "Highline (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b1d955afec114104ac572accdd250aa2.webp",
         "fuel_type": "No especificado",
@@ -11508,10 +11938,14 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa"
+        "model_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        }
     },
     {
-        "_id": "f4b194f3-c0b1-40b1-92d1-6f492ebd9aa1",
+        "_id": {
+            "$oid": "4b40618baf77e1f14a718d87"
+        },
         "name": "Exclusive (2025)",
         "image_url": "https://acroadtrip.blob.core.windows.net/catalogo-imagenes/s/RT_V_b1d955afec114104ac572accdd250aa2.webp",
         "fuel_type": "No especificado",
@@ -11608,6 +12042,8 @@
                 "valid_from": "2025-10-10"
             }
         ],
-        "model_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa"
+        "model_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        }
     }
 ]

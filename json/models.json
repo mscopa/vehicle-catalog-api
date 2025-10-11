@@ -1,236 +1,392 @@
 [
     {
-        "_id": "e964e040-9b12-4ff8-8cb7-6d27043055b4",
+        "_id": {
+            "$oid": "7a64dc12e2244fd2298e9d14"
+        },
         "name": "Bronco",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "bbc9280e-2389-47c4-9fa4-086dbfd3b600",
+        "_id": {
+            "$oid": "e230d73347d328d86c758168"
+        },
         "name": "Bronco Sport",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "18497ba2-2fd9-4933-bed2-1839f5523559",
+        "_id": {
+            "$oid": "21982220d166044531ef61e6"
+        },
         "name": "E-Transit",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "73f2f681-f2a6-43c2-b7a9-a0cb06ba8201",
+        "_id": {
+            "$oid": "cf4d4825ef30a7cbac495d5b"
+        },
         "name": "Everest",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "5e7f7cb9-8cc0-4c4b-b009-fc3e92f8ddff",
+        "_id": {
+            "$oid": "42d65b17baaf5c1f903bd9da"
+        },
         "name": "F-150 Híbrida",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "813808a8-a1a0-4411-83f0-ce53d6efd813",
+        "_id": {
+            "$oid": "6de82e1e841d14d55be2ae0f"
+        },
         "name": "F-150 Raptor",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "0c05f802-b6f2-47ae-9f41-0d5449eb3f36",
+        "_id": {
+            "$oid": "8ec58064847b8d4c5b596c01"
+        },
         "name": "F-150 Tremor",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "0d19779c-d82c-4bf1-a5d0-43661f23bac1",
+        "_id": {
+            "$oid": "668fdf3ff643cedcd9f1c75c"
+        },
         "name": "Kuga Híbrida",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "d3ed152b-b9fc-4d20-b803-50304eae2ccc",
+        "_id": {
+            "$oid": "f33f23388107ed1485f332f1"
+        },
         "name": "Maverick",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "ba39d578-b669-47b4-8135-80a00b3f9872",
+        "_id": {
+            "$oid": "6218f4317f7c4e8b45333eb0"
+        },
         "name": "Maverick Híbrida",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "640fe0fe-473e-472c-a4a2-6190f1168d8e",
+        "_id": {
+            "$oid": "9803a767d3d20dd6e8e4e980"
+        },
         "name": "Mustang",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "b378d01b-bc46-4428-9c8e-148d0a00fc82",
+        "_id": {
+            "$oid": "cf6b2eeadb7490db0bb58baf"
+        },
         "name": "Mustang Mach-E",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "15de42a0-199f-472d-bbe1-1548f8bdaec9",
+        "_id": {
+            "$oid": "4e7f9041b82de318e99223fe"
+        },
         "name": "Ranger",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "73e7d1ec-9e8c-4ccf-b52e-5c94a45922a4",
+        "_id": {
+            "$oid": "b76449cbb549ba92a2cb5665"
+        },
         "name": "Ranger Raptor",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "d1390bb7-3e79-4745-b76b-56dfebe30868",
+        "_id": {
+            "$oid": "4b29fd5f396c9865f78305d4"
+        },
         "name": "Territory",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "0a26752a-4702-4f4f-b3ee-fec08efd7c8c",
+        "_id": {
+            "$oid": "cada76149f49a5e636ce8812"
+        },
         "name": "Transit",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "f3c68fd8-18da-4d27-b480-2e4c1b30b925",
+        "_id": {
+            "$oid": "bbc22097d36126679af7accd"
+        },
         "name": "Transit Chasis",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "c9402385-3800-4839-9d11-725875fad1ad",
+        "_id": {
+            "$oid": "673ba1babb5b0f0de2e335aa"
+        },
         "name": "Transit Minibus",
         "is_active": true,
-        "make_id": "26337c89-2f39-420c-9f05-f54be1a9e341"
+        "make_id": {
+            "$oid": "b392fea2295f97ce85bda5cd"
+        }
     },
     {
-        "_id": "56bbe90e-23db-44a1-8844-9bd456cb0cdb",
+        "_id": {
+            "$oid": "2e38e1f2b463a848fdc7c20c"
+        },
         "name": "Argo",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "539b111f-a2d9-4cef-9036-aa5a47f1aa18",
+        "_id": {
+            "$oid": "3ca5b2bde91841e0a0a96a0d"
+        },
         "name": "Cronos",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "f764dee4-82bf-4762-b9ec-05d60341edf9",
+        "_id": {
+            "$oid": "74ce8b951874da8d6186fb2c"
+        },
         "name": "Fastback",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "bfcc372b-4d57-40a9-bdb1-eebe292da1e3",
+        "_id": {
+            "$oid": "75d7414ab6652419fe4e24f6"
+        },
         "name": "Fastback Abarth",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "11cf4b94-b823-4621-8dcc-fa044c063178",
+        "_id": {
+            "$oid": "2ed881709cc610901a6396e2"
+        },
         "name": "Fiorino",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "de989718-9bb0-4bf9-b009-84a151342e13",
+        "_id": {
+            "$oid": "10fe7dbd0810382af3dd2707"
+        },
         "name": "Mobi",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "4452b31f-6972-4ed9-8b1f-b8188f8f8999",
+        "_id": {
+            "$oid": "f0aae8eb00a4438d0df44153"
+        },
         "name": "Pulse",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "de8e4ed0-138e-47b5-9323-2d2fc4cceb1b",
+        "_id": {
+            "$oid": "7f61229e91060bbab6d9f9a8"
+        },
         "name": "Pulse Abarth",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "928c17d2-665e-4260-b04a-7e7678176b1c",
+        "_id": {
+            "$oid": "0b3a09aa918b231ec3197f2d"
+        },
         "name": "Strada",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "e857a92c-86f6-406e-863f-a2888f6c18e1",
+        "_id": {
+            "$oid": "f8dcff7a71352c998a929590"
+        },
         "name": "Titano",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "fb83217c-0ef0-4c1d-94ed-0c452dadc72a",
+        "_id": {
+            "$oid": "ef16ad9ab9db074b2c1aa593"
+        },
         "name": "Toro",
         "is_active": true,
-        "make_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201"
+        "make_id": {
+            "$oid": "231b43293ef6c1d0dd440b82"
+        }
     },
     {
-        "_id": "8b31d83b-bb14-4cdc-8e08-0e6d984439ea",
+        "_id": {
+            "$oid": "20fbc3d6bf03aa0e4a56b7a2"
+        },
         "name": "Amarok",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "ef4334d8-5c00-446e-9ea3-e3da0a4f3612",
+        "_id": {
+            "$oid": "19addf726a34052132ff08df"
+        },
         "name": "Nivus",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "3679df4a-8123-4bf1-9db6-d25308d3f9b3",
+        "_id": {
+            "$oid": "624bc56f60a9be8248bf0ab3"
+        },
         "name": "Polo 5P",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "a9ba7a8f-18af-4209-b8aa-4dc0cd567dc7",
+        "_id": {
+            "$oid": "f3f380cf67f15d53eb46d35b"
+        },
         "name": "Saveiro",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "713e88b7-c146-4843-902d-4a1bdd3ccc95",
+        "_id": {
+            "$oid": "d841de0338f412864e248f2e"
+        },
         "name": "T-Cross",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "181d9c2a-f561-4ed6-bf36-25a8f4914b2f",
+        "_id": {
+            "$oid": "f28175bcd383196ebb627c03"
+        },
         "name": "Taos",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "a1dc261c-bdbb-47f7-93af-62e2623e20a3",
+        "_id": {
+            "$oid": "e15eb4141f2fff134d2264c2"
+        },
         "name": "Tera",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "cba56659-324c-4765-826e-4b89348dc087",
+        "_id": {
+            "$oid": "d83e49d1be751692fdde1230"
+        },
         "name": "Tiguan",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "0e0568fd-c3d8-4aa2-922f-c315d02db237",
+        "_id": {
+            "$oid": "7a804d9e303436e1a1e4a697"
+        },
         "name": "Vento GLI",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     },
     {
-        "_id": "a3b18158-b6aa-4db2-acc6-db9c21d3adaa",
+        "_id": {
+            "$oid": "0ae556e650ae57493df4abf3"
+        },
         "name": "Virtus",
         "is_active": true,
-        "make_id": "4f5af997-5aec-4699-8516-107aca0ea78b"
+        "make_id": {
+            "$oid": "379ebff4b3a653cf6610a594"
+        }
     }
 ]
