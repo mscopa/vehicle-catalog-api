@@ -1,0 +1,20 @@
+[
+    {
+        "_id": "26337c89-2f39-420c-9f05-f54be1a9e341",
+        "name": "Ford",
+        "logo_url": "images/marcas/ford.png",
+        "is_active": true
+    },
+    {
+        "_id": "e9a99eee-5f3e-48ea-ab20-1290b1eb5201",
+        "name": "Fiat",
+        "logo_url": "images/marcas/fiat.png",
+        "is_active": true
+    },
+    {
+        "_id": "4f5af997-5aec-4699-8516-107aca0ea78b",
+        "name": "Volkswagen",
+        "logo_url": "images/marcas/volkswagen.png",
+        "is_active": true
+    }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "e4a1c3d2-7b6f-4a8e-9c1d-0e2f8a3b5d7c",
+    "githubId": "123456",
+    "displayName": "Mauro Copa",
+    "email": "mauro.copa@example.com",
+    "username": "maurocopa",
+    "profileUrl": "https://github.com/maurocopa",
+    "role": "admin"
+  },
+  {
+    "_id": "f8b2e1a9-3d7c-4b6f-8e9c-1d0e2f8a3b5d",
+    "githubId": "789012",
+    "displayName": "Juan Perez",
+    "email": "juan.perez@example.com",
+    "username": "juanperez",
+    "profileUrl": "https://github.com/juanperez",
+    "role": "user"
+  },
+  {
+    "_id": "a9c3d2e1-7f6b-4a8e-9c1d-0e2f8a3b5d7c",
+    "githubId": "345678",
+    "displayName": "Maria Gomez",
+    "email": "maria.gomez@example.com",
+    "username": "mariagomez",
+    "profileUrl": "https://github.com/mariagomez",
+    "role": "user"
+  }
+]
