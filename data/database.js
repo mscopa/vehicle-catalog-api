@@ -11,7 +11,7 @@ const initDb = (callback) => {
     }
     MongoClient.connect(process.env.MONGODB_URI)
     .then((client) => {
-        database = client;
+        database = client.db();
         callback(null, database);
     })
     .catch((err) => {
@@ -26,4 +26,11 @@ const getDatabase = () => {
     return database;
 };
 
-module.exports = { initDb, getDatabase }
+const closeDb = () => {
+    if (database) {
+        database.client.close();
+        database = undefined;
+    }
+};
+
+module.exports = { initDb, getDatabase, closeDb }

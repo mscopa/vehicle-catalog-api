@@ -4,7 +4,7 @@ const ObjectId = require('mongodb').ObjectId;
 const getAll = async (req, res) => {
     //#swagger.tags=['Versions']
     try {
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('versions').find();
+        const result = await mongodb.getDatabase().collection('versions').find();
         result.toArray().then((versions) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(versions);
@@ -22,7 +22,7 @@ const getSingle = async (req, res) => {
     }
     try {
         const versionId = new ObjectId(req.params.id);
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('versions').find({ _id: versionId });
+        const result = await mongodb.getDatabase().collection('versions').find({ _id: versionId });
         result.toArray().then((versions) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(versions[0]);
@@ -44,7 +44,7 @@ const createVersion = async (req, res) => {
             prices: req.body.prices,
             model_id: new ObjectId(req.body.model_id)
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('versions').insertOne(version);
+        const response = await mongodb.getDatabase().collection('versions').insertOne(version);
         if (response.acknowledged) {
             res.status(201).json(response);
         } else {
@@ -72,7 +72,7 @@ const updateVersion = async (req, res) => {
             prices: req.body.prices,
             model_id: new ObjectId(req.body.model_id)
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('versions').replaceOne({ _id: versionId }, version);
+        const response = await mongodb.getDatabase().collection('versions').replaceOne({ _id: versionId }, version);
         if (response.modifiedCount > 0) {
             res.status(204).send();
         } else {
@@ -91,7 +91,7 @@ const deleteVersion = async (req, res) => {
     }
     try {
         const versionId = new ObjectId(req.params.id);
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('versions').deleteOne({ _id: versionId });
+        const response = await mongodb.getDatabase().collection('versions').deleteOne({ _id: versionId });
         if (response.deletedCount > 0) {
             res.status(204).send();
         } else {

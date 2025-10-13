@@ -4,7 +4,7 @@ const ObjectId = require('mongodb').ObjectId;
 const getAll = async (req, res) => {
     //#swagger.tags=['Users']
     try {
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('users').find();
+        const result = await mongodb.getDatabase().collection('users').find();
         result.toArray().then((users) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(users);
@@ -22,7 +22,7 @@ const getSingle = async (req, res) => {
     }
     try {
         const userId = new ObjectId(req.params.id);
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('users').find({ _id: userId });
+        const result = await mongodb.getDatabase().collection('users').find({ _id: userId });
         result.toArray().then((users) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(users[0]);
@@ -43,7 +43,7 @@ const createUser = async (req, res) => {
             profileUrl: req.body.profileUrl,
             role: req.body.role || 'user'
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('users').insertOne(user);
+        const response = await mongodb.getDatabase().collection('users').insertOne(user);
         if (response.acknowledged) {
             res.status(201).json(response);
         } else {
@@ -70,7 +70,7 @@ const updateUser = async (req, res) => {
             profileUrl: req.body.profileUrl,
             role: req.body.role
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('users').replaceOne({ _id: userId }, user);
+        const response = await mongodb.getDatabase().collection('users').replaceOne({ _id: userId }, user);
         if (response.modifiedCount > 0) {
             res.status(204).send();
         } else {
@@ -89,7 +89,7 @@ const deleteUser = async (req, res) => {
     }
     try {
         const userId = new ObjectId(req.params.id);
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('users').deleteOne({ _id: userId });
+        const response = await mongodb.getDatabase().collection('users').deleteOne({ _id: userId });
         if (response.deletedCount > 0) {
             res.status(204).send();
         } else {

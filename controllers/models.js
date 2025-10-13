@@ -4,7 +4,7 @@ const ObjectId = require('mongodb').ObjectId;
 const getAll = async (req, res) => {
     //#swagger.tags=['Models']
     try {
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('models').find();
+        const result = await mongodb.getDatabase().collection('models').find();
         result.toArray().then((models) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(models);
@@ -23,7 +23,7 @@ const getSingle = async (req, res) => {
     
     try {
         const modelId = new ObjectId(req.params.id);
-        const result = await mongodb.getDatabase().db('vehicles_catalog').collection('models').find({ _id: modelId });
+        const result = await mongodb.getDatabase().collection('models').find({ _id: modelId });
         result.toArray().then((models) => {
             res.setHeader('Content-Type', 'application/json');
             res.status(200).json(models[0]);
@@ -41,7 +41,7 @@ const createModel = async (req, res) => {
             is_active: req.body.is_active,
             make_id: new ObjectId(req.body.make_id)
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('models').insertOne(model);
+        const response = await mongodb.getDatabase().collection('models').insertOne(model);
         if (response.acknowledged) {
             res.status(201).json(response);
         } else {
@@ -65,7 +65,7 @@ const updateModel = async (req, res) => {
             is_active: req.body.is_active,
             make_id: new ObjectId(req.body.make_id)
         };
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('models').replaceOne({ _id: modelId }, model);
+        const response = await mongodb.getDatabase().collection('models').replaceOne({ _id: modelId }, model);
         if (response.modifiedCount > 0) {
             res.status(204).send();
         } else {
@@ -84,7 +84,7 @@ const deleteModel = async (req, res) => {
     }
     try {
         const modelId = new ObjectId(req.params.id);
-        const response = await mongodb.getDatabase().db('vehicles_catalog').collection('models').deleteOne({ _id: modelId });
+        const response = await mongodb.getDatabase().collection('models').deleteOne({ _id: modelId });
         if (response.deletedCount > 0) {
             res.status(204).send();
         } else {
